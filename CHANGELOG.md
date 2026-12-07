@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.58] - 2026-12-07
+### Added
+- 🛠️ Added `skill-lint.toml` (`ignore = ["DIR002", "SEM"]`) to allow per-skill `CHANGELOG.md` files at the skill root and aligned all 4 extension/plugin manifests to `0.3.58`.
+
 ## [0.3.57] - 2026-11-08
 ### Added
 - 🧹 **Worktree Teardown & Remote Handoff (`conductor-worktree-hitl` v2.3.2)**: Documented the 3-step worktree fast-cleanup protocol in `SKILL.md` (push branch to `origin`, file `"🧹 Clean this up: ..."` GHI, and remove/prune local worktree).

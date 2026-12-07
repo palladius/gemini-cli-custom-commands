@@ -1,0 +1,21 @@
+# skill-lint.toml — SkillLint configuration
+# Per-skill CHANGELOG.md is intentionally kept at the skill root for agent
+# editing visibility and validate_skills.py parity (references/ is reserved
+# for runtime operational docs loaded on demand).
+
+select = []
+
+ignore = [
+  "DIR002",  # Allow per-skill CHANGELOG.md at skill root (zero runtime token cost; clearer agent editing visibility)
+  "SEM",     # Skip LLM semantic checks during deterministic local/CI linting
+]
+
+min_severity = "warning"
+
+exclude = [
+  ".git",
+  ".venv",
+  "node_modules",
+  "__pycache__",
+  ".DS_Store",
+]

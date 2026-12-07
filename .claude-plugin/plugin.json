@@ -1,7 +1,7 @@
 {
   "name": "palladius-common-commands",
   "description": "Riccardo's public Antigravity custom commands, GCP/SRE tools, and agent skills.",
-  "version": "0.3.56",
+  "version": "0.3.58",
   "author": {
     "name": "Riccardo Carlesso"
   }
