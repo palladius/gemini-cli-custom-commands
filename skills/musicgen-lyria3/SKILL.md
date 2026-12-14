@@ -7,6 +7,7 @@ description: >-
   artist avatar, album, metadata) and saves matching lyrics (.txt) in the same directory.
 metadata:
   version: 0.2.0
+  changelog: "references/CHANGELOG.md"
 compatibility: Gemini CLI
 ---
 

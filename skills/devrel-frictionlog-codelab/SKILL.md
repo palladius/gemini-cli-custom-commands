@@ -4,6 +4,7 @@ description: >-
   🥑 [DevRel] Automates friction logging for Google Codelabs (v2.0) with multi-instance collision guards, reentrant gcloud configs, pre-teardown UAT gates, and deterministic telemetry.
 metadata:
   version: 0.3.5
+  changelog: "references/CHANGELOG.md"
 ---
 
 # DevRel Friction Log Codelab

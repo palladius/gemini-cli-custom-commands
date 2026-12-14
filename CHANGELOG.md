@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.59] - 2026-12-14
+### Changed
+- 📦🛠️ **Per-Skill `references/CHANGELOG.md` Migration (`palladius/pvt-skillume#5`)**: Migrated all 6 per-skill `CHANGELOG.md` files to `references/CHANGELOG.md` with explicit `metadata.changelog: "references/CHANGELOG.md"` in `SKILL.md`, and re-enabled `DIR002` in `skill-lint.toml`.
+
 ## [0.3.58] - 2026-12-07
 ### Added
 - 🛠️ Added `skill-lint.toml` (`ignore = ["DIR002", "SEM"]`) to allow per-skill `CHANGELOG.md` files at the skill root and aligned all 4 extension/plugin manifests to `0.3.58`.

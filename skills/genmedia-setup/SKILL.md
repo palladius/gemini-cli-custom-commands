@@ -4,6 +4,7 @@ description: >-
   Install, setup and use GenMedia (MCP) tools and related Gemini skills.
 metadata:
   version: 0.1.2
+  changelog: "references/CHANGELOG.md"
 compatibility: Gemini CLI
 ---
 
